@@ -1,3 +1,5 @@
+import kotlin.text.replace
+
 plugins {
 	id("net.fabricmc.fabric-loom")
 	`maven-publish`
@@ -15,7 +17,7 @@ val loaderVersion = providers.gradleProperty("loader_version").get()
 val fabricApiVersion = providers.gradleProperty("fabric_api_version").get()
 
 base {
-    archivesName.set("${modName}-fabric-${minecraftVersion}")
+    archivesName.set("${modName.replace(" ", "_")}-fabric-${minecraftVersion}")
 
     libsDirectory.set(file("${projectDir}/target"))
 }
@@ -27,12 +29,29 @@ repositories {
 loom {
 	splitEnvironmentSourceSets()
 
+    runs {
+        create("datagen") {
+            client()
+            name = "Data Generation"
+            vmArg("-Dfabric-api.datagen")
+            vmArg("-Dfabric-api.datagen.output-dir=${file("src/main/generated")}")
+            vmArg("-Dfabric-api.datagen.modid=$modId")
+            runDir("run/datagen")
+        }
+    }
+
 	mods {
 		register(modId) {
 			sourceSet(sourceSets.main.get())
 			sourceSet(sourceSets.getByName("client"))
 		}
 	}
+}
+
+sourceSets {
+    main {
+        resources.srcDir("src/main/generated")
+    }
 }
 
 dependencies {

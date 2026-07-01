@@ -17,6 +17,9 @@
         ],
         "client": [
             "com.thlion.vanilla_upgrade.client.VanillaUpgradeModClient"
+        ],
+        "fabric-datagen": [
+            "com.thlion.vanilla_upgrade.datagen.VanillaUpgradeDataGenerator"
         ]
     },
     "mixins": [

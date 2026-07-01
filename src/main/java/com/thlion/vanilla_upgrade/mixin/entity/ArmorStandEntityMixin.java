@@ -15,7 +15,6 @@ import net.minecraft.world.entity.decoration.ArmorStand;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.NotNull;
-import org.jspecify.annotations.NonNull;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
@@ -30,9 +29,6 @@ public abstract class ArmorStandEntityMixin {
 
     @Shadow
     public abstract boolean showArms();
-
-    @Shadow
-    public abstract InteractionResult interact(Player player, InteractionHand hand, Vec3 location);
 
     @Inject(
         method = "getPickResult",
@@ -65,7 +61,7 @@ public abstract class ArmorStandEntityMixin {
         at = @At("HEAD"),
         cancellable = true
     )
-    public void injectInteract(@NonNull Player player, InteractionHand hand, Vec3 location, CallbackInfoReturnable<InteractionResult> cir) {
+    public void injectInteract(@NotNull Player player, InteractionHand hand, Vec3 location, CallbackInfoReturnable<InteractionResult> cir) {
         if (player.level().isClientSide()) {
             return;
         }

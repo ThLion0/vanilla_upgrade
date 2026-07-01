@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glow_item_frame",
+    "minecraft:phantom_membrane"
+  ],
+  "result": {
+    "components": {
+      "minecraft:custom_model_data": {
+        "strings": [
+          "invisible_glow_item_frame"
+        ]
+      },
+      "minecraft:entity_data": {
+        "Invisible": 1,
+        "id": "minecraft:glow_item_frame"
+      },
+      "minecraft:item_name": {
+        "fallback": "Invisible Glow Item Frame",
+        "translate": "item.vanilla_upgrade.invisible_glow_item_frame"
+      }
+    },
+    "id": "minecraft:glow_item_frame"
+  }
+}

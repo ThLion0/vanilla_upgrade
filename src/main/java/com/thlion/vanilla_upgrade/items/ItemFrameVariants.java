@@ -1,6 +1,7 @@
 package com.thlion.vanilla_upgrade.items;
 
 import com.thlion.vanilla_upgrade.utils.ItemVariant;
+import net.minecraft.core.component.DataComponentPatch;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
@@ -36,8 +37,8 @@ public class ItemFrameVariants {
     }
 
     private static class ItemFrameVariant extends ItemVariant {
-        protected ItemFrameVariant(ItemStack itemStack) {
-            super(itemStack);
+        protected ItemFrameVariant(Item item, DataComponentPatch components) {
+            super(item, components);
         }
 
         public static @NotNull ItemFrameVariant create(String itemId, boolean isGlow) {
@@ -68,12 +69,13 @@ public class ItemFrameVariants {
                 translationFallback
             );
 
-            ItemStack itemStack = new ItemStack(baseItem);
-            itemStack.set(DataComponents.ENTITY_DATA, TypedEntityData.of(entityType, compoundTag));
-            itemStack.set(DataComponents.CUSTOM_MODEL_DATA, customModelData);
-            itemStack.set(DataComponents.ITEM_NAME, itemTranslationKey);
+            DataComponentPatch components = DataComponentPatch.builder()
+                .set(DataComponents.ENTITY_DATA, TypedEntityData.of(entityType, compoundTag))
+                .set(DataComponents.CUSTOM_MODEL_DATA, customModelData)
+                .set(DataComponents.ITEM_NAME, itemTranslationKey)
+                .build();
 
-            return new ItemFrameVariant(itemStack);
+            return new ItemFrameVariant(baseItem, components);
         }
     }
 }

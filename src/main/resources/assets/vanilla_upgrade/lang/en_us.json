@@ -9,6 +9,7 @@
   "gamerule.vanilla_upgrade.better_keep_inventory.description": "When keepInventory is enabled, players keep their items but drop experience and receive Hunger after death.",
 
   "item.vanilla_upgrade.small_armor_stand": "Small Armor Stand",
+  "item.vanilla_upgrade.armor_stand_with_arms": "Armor Stand With Arms",
   "item.vanilla_upgrade.armor_stand.with_arms": "With Arms",
 
   "item.vanilla_upgrade.invisible_item_frame": "Invisible Item Frame",

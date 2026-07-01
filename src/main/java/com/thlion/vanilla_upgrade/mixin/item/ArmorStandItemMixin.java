@@ -15,8 +15,7 @@ import net.minecraft.world.item.component.TypedEntityData;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.phys.AABB;
 import org.jetbrains.annotations.NotNull;
-import org.jspecify.annotations.NonNull;
-import org.jspecify.annotations.Nullable;
+import org.jetbrains.annotations.Nullable;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
@@ -46,7 +45,7 @@ public class ArmorStandItemMixin<T extends Entity> {
         )
     )
     public @Nullable T createArmorStand(
-        @NonNull EntityType<T> entityType,
+        @NotNull EntityType<T> entityType,
         ServerLevel level,
         Consumer<T> postSpawnConfig,
         BlockPos spawnPos,
