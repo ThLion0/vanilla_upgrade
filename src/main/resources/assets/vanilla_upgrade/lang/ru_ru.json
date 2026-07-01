@@ -9,7 +9,7 @@
   "gamerule.vanilla_upgrade.better_keep_inventory.description": "Если keep_inventory включён, игроки сохраняют предметы, но теряют опыт и получают эффект голода после смерти",
 
   "item.vanilla_upgrade.small_armor_stand": "Маленькая стойка для брони",
-  "item.vanilla_upgrade.armor_stand_with_arms": "Стойка для брони с руками",
+  "item.vanilla_upgrade.armor_stand_with_arms": "Стойка для брони",
   "item.vanilla_upgrade.armor_stand.with_arms": "Стойка с руками",
 
   "item.vanilla_upgrade.invisible_item_frame": "Невидимая рамка",
