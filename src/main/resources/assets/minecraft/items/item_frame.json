@@ -1,0 +1,19 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "cases": [
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "vanilla_upgrade:item/invisible_item_frame"
+                },
+                "when": "invisible_item_frame"
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/item_frame"
+        }
+    }
+}

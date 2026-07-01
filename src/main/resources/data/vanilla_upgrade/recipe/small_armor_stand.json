@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "/": "minecraft:stick",
+    "_": "minecraft:smooth_stone_slab"
+  },
+  "pattern": [
+    " / ",
+    "/_/"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:armor_stand",
+    "components": {
+      "minecraft:custom_model_data": {
+        "strings": ["small_armor_stand"]
+      },
+      "minecraft:item_name": {
+        "translate": "item.vanilla_upgrade.small_armor_stand",
+        "fallback": "Small Armor Stand"
+      },
+      "minecraft:entity_data": {
+        "id": "minecraft:armor_stand",
+        "Small": true,
+        "ShowArms": false
+      }
+    }
+  }
+}

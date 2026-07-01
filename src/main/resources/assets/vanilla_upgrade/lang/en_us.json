@@ -1,0 +1,16 @@
+{
+  "gamerule.vanilla_upgrade.ender_dragon_griefing": "Allow Ender Dragon to destroy blocks",
+  "gamerule.vanilla_upgrade.enderman_griefing": "Allow Enderman to pick up blocks",
+  "gamerule.vanilla_upgrade.allow_entering_end_using_portals": "Allow End",
+  "gamerule.vanilla_upgrade.allow_entering_end_using_portals.description": "Controls whether players are allowed to enter the End.",
+  "gamerule.vanilla_upgrade.allow_eating_when_full": "Allow eating when full",
+  "gamerule.vanilla_upgrade.allow_eating_when_full.description": "Controls whether players are allowed to eat food while their hunger bar is full.",
+  "gamerule.vanilla_upgrade.better_keep_inventory": "Better Keep Inventory",
+  "gamerule.vanilla_upgrade.better_keep_inventory.description": "When keepInventory is enabled, players keep their items but drop experience and receive Hunger after death.",
+
+  "item.vanilla_upgrade.small_armor_stand": "Small Armor Stand",
+  "item.vanilla_upgrade.armor_stand.with_arms": "With Arms",
+
+  "item.vanilla_upgrade.invisible_item_frame": "Invisible Item Frame",
+  "item.vanilla_upgrade.invisible_glow_item_frame": "Invisible Glow Item Frame"
+}

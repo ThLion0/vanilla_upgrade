@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "package": "com.thlion.vanilla_upgrade.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "accessors.ArmorStandEntityAccessor",
+
+    "item.ArmorStandItemMixin",
+    "item.ConsumableMixin",
+    "item.FoodPropertiesMixin",
+
+    "block.CakeBlockMixin",
+    "block.FarmlandBlockMixin",
+
+    "entity.TypedEntityDataMixin",
+    "entity.PlayerEntityMixin",
+    "entity.ServerPlayerEntityMixin",
+    "entity.ArmorStandEntityMixin",
+    "entity.ItemFrameEntityMixin",
+    "entity.GlowItemFrameEntityMixin",
+    "entity.EnderManEntityMixin",
+    "entity.EnderDragonEntityMixin",
+
+    "level.ServerLevelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

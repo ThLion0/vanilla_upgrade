@@ -1,0 +1,16 @@
+{
+  "gamerule.vanilla_upgrade.ender_dragon_griefing": "Разрушительные действия дракона",
+  "gamerule.vanilla_upgrade.enderman_griefing": "Разрушительные действия эндермена",
+  "gamerule.vanilla_upgrade.allow_entering_end_using_portals": "Доступ в Край",
+  "gamerule.vanilla_upgrade.allow_entering_end_using_portals.description": "Определяет, могут ли игроки входить в Край",
+  "gamerule.vanilla_upgrade.allow_eating_when_full": "Еда при полном голоде",
+  "gamerule.vanilla_upgrade.allow_eating_when_full.description": "Определяет, могут ли игроки есть при полной шкале голода",
+  "gamerule.vanilla_upgrade.better_keep_inventory": "Улучшенное сохранение инвентаря",
+  "gamerule.vanilla_upgrade.better_keep_inventory.description": "Если keepInventory включён, игроки сохраняют предметы, но теряют опыт и получают эффект голода после смерти",
+
+  "item.vanilla_upgrade.small_armor_stand": "Маленькая стойка для брони",
+  "item.vanilla_upgrade.armor_stand.with_arms": "Стойка с руками",
+
+  "item.vanilla_upgrade.invisible_item_frame": "Невидимая рамка",
+  "item.vanilla_upgrade.invisible_glow_item_frame": "Невидимая светящаяся рамка"
+}
