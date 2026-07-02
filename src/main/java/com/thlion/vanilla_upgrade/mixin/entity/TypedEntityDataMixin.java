@@ -35,7 +35,10 @@ public class TypedEntityDataMixin<IdType> {
         if (this.type.getClass() == EntityType.class) {
             boolean isSmall = this.tag.getBoolean("ShowArms").orElse(false);
             if (this.type == EntityType.ARMOR_STAND && isSmall) {
-                consumer.accept(Component.translatable("item.vanilla_upgrade.armor_stand.with_arms").withStyle(ChatFormatting.GRAY, ChatFormatting.ITALIC));
+                consumer.accept(
+                    Component.translatable("item.vanilla_upgrade.armor_stand.with_arms")
+                        .withStyle(ChatFormatting.GRAY, ChatFormatting.ITALIC)
+                );
             }
         }
     }
